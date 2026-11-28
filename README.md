@@ -224,8 +224,8 @@ O projeto foi construído em etapas. Os pacotes entregues estão em [`entregas/`
 
 | Etapa | Conteúdo | Pacote |
 |---|---|---|
-| 1 | — | *(a adicionar)* |
-| 2 | — | *(a adicionar)* |
+| 1 | Especificação do projeto e cadastro das entidades sem referências (Empreiteiro e Equipamento) com MySQL | [`LPII - Etapa 1 - Rian Ruela Ribeiro.zip`](entregas/LPII%20-%20Etapa%201%20-%20Rian%20Ruela%20Ribeiro.zip) |
+| 2 | Cadastro de Obras e relacionamento n:n entre obras e equipamentos (Alocação), com janela de ligação | [`LPII - Etapa 2 - Rian Ruela Ribeiro.zip`](entregas/LPII%20-%20Etapa%202%20-%20Rian%20Ruela%20Ribeiro.zip) |
 | 4 | Herança com abas, relacionamento n:n, associação e pesquisa com filtros de várias entidades | [`LPII - Etapa 4 - Rian Ruela Ribeiro.zip`](entregas/LPII%20-%20Etapa%204%20-%20Rian%20Ruela%20Ribeiro.zip) |
 
 ---
